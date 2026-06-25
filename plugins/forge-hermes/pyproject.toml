@@ -1,0 +1,11 @@
+[project]
+name = "nmg-forge-hermes"
+version = "1.0.0"
+description = "Hermes plugin for NMG Forge Kanban"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.28.0",
+]
+
+[project.entry-points."hermes.plugins"]
+forge_kanban = "forge_hermes.plugin:ForgeKanbanPlugin"

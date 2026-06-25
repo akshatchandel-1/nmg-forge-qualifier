@@ -1,0 +1,12 @@
+{
+  "name": "nmg-forge-qualifier",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "backend:serve": "cd backend && php artisan serve",
+    "backend:migrate": "cd backend && php artisan migrate --seed",
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "setup": "npm run backend:migrate && cd frontend && npm install && cd ../openclaw-plugin && npm install"
+  }
+}

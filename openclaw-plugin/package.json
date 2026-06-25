@@ -1,0 +1,20 @@
+{
+  "name": "nmg-forge-kanban-openclaw",
+  "version": "1.0.0",
+  "description": "OpenClaw plugin for NMG Forge Kanban board integration",
+  "main": "index.js",
+  "openclaw": {
+    "pluginId": "nmg-forge-kanban",
+    "displayName": "NMG Forge Kanban",
+    "tools": [
+      "forge_list_boards",
+      "forge_show_board",
+      "forge_create_card",
+      "forge_move_card",
+      "forge_status_report"
+    ]
+  },
+  "dependencies": {
+    "axios": "^1.11.0"
+  }
+}
